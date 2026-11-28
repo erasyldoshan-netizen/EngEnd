@@ -1,0 +1,5 @@
+{
+  "name": "engend-marketplace",
+  "owner": { "name": "EngEnd" },
+  "plugins": [{ "name": "engend", "source": "./plugins/engend", "description": "EngEnd design system skill for Claude Code" }]
+}
