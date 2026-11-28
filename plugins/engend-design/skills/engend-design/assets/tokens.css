@@ -1,0 +1,46 @@
+/* EngEnd design tokens. Source of truth: Figma file 6jqS0JyFSslX7tG6YOUc1i (collections Palette, Colors, Dimensions). */
+:root {
+  /* Colors */
+  --color-canvas: #EFF3FA;
+  --color-surface: #FFFFFF;
+  --color-brand: #17366A;
+  --color-text: #142341;
+  --color-muted: #4D5E78;
+  --color-subtle: #E7F0FF;
+  --color-accent: #A9CEFF;
+  --color-border: #D4E0F2;
+  --color-danger: #9B3038;
+  --color-error: #FCE8E5;
+  --color-inverse: #FFFFFF;
+  --color-cobalt: #254FD9;
+  --color-indigo: #202C91;
+  --color-sky: #81BCFF;
+  --color-lavender: #C4B8FF;
+  --color-peach: #FFD0AA;
+  --color-blue-wash: #EAF0FF;
+  --color-success: #165A53;
+  --color-success-wash: #D8F4EE;
+  --color-amber: #753A16;
+  --color-amber-wash: #FFEBCB;
+
+  /* Spacing (Dimensions collection) */
+  --unit-4: 4px;  --unit-8: 8px;  --unit-12: 12px; --unit-16: 16px; --unit-20: 20px;
+  --unit-24: 24px; --unit-32: 32px; --unit-40: 40px; --unit-48: 48px; --unit-64: 64px;
+
+  /* Radius (measured from components) */
+  --radius-control: 8px;   /* buttons, inputs, cards */
+  --radius-option: 12px;   /* quiz options */
+
+  /* Control heights */
+  --height-s: 32px; --height-m: 40px; --height-l: 48px; --height-input: 48px;
+
+  /* Typography */
+  --font-family: "Inter", system-ui, sans-serif;
+}
+.type-display { font: 700 48px/55px var(--font-family); }
+.type-title   { font: 700 30px/36px var(--font-family); }
+.type-heading { font: 600 21px/27px var(--font-family); }
+.type-body    { font: 400 16px/23px var(--font-family); }
+.type-label   { font: 600 14px/20px var(--font-family); }
+.type-small   { font: 400 14px/20px var(--font-family); }
+.type-caption { font: 400 12px/17px var(--font-family); }
