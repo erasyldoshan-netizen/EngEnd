@@ -9,7 +9,7 @@
 ## Установка в Claude Code
 
 ```text
-/plugin marketplace add erasyldoshan-netizen/engend-plugins
+/plugin marketplace add erasyldoshan-netizen/EngEnd
 /plugin install engend@engend-marketplace
 ```
 
